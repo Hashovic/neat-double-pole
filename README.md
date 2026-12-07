@@ -1,5 +1,7 @@
 # NeuroEvolution of Augmenting Topologies (NEAT)
 
+
+
 Here I will explain the details for this implementation of the <a href="https://gwern.net/doc/reinforcement-learning/exploration/2002-stanley.pdf?utm_source=chatgpt.com">NEAT algorithm</a>
 to solve the double pole balancing problem.
 The C++ programming language was primarily used along with the openFrameworks library for the GUI.
@@ -34,5 +36,8 @@ This part is much more complicated and involved. At a high-level, each individua
 input node id and the output node id along with the weight of that connection. Connections in NEAT also store innovation numbers. Innovation numbers make sure that there are no duplicates in the
 population. This is most important during crossover. Innovation numbers that match are considered the same mutation.
 
-The Population stores many Genomes and runs each genome through a simulation and assigns them fitness based on the fitness function outline in the NEAT Paper (linked above). This assigns a fitness
-based on the time alive and the minimization of movement. The second part of the fitness function prevents it from shaking back and forth very fast which would be an undesired solution to the problem.
+The Population stores many Genomes and runs each genome through a simulation and assigns them fitness based on the fitness function outlined in the NEAT Paper (linked above). This assigns a fitness
+based on the time the Genome stays alive and the minimization of movement. The second part of the fitness function prevents it from shaking back and forth very fast which would be an undesired solution to the problem.
+
+### Details
+
