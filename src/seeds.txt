@@ -1,0 +1,2 @@
+stable = 1796614883 200 gens
+fancy = 1796659812 250 gens
