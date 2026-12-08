@@ -1,12 +1,15 @@
 # NeuroEvolution of Augmenting Topologies (NEAT)
 
 
-
 Here I will explain the details for this implementation of the <a href="https://gwern.net/doc/reinforcement-learning/exploration/2002-stanley.pdf?utm_source=chatgpt.com">NEAT algorithm</a>
 to solve the double pole balancing problem.
 The C++ programming language was primarily used along with the openFrameworks library for the GUI.
 
 There are two main parts to this project. The first part is the physics simulation and the second is the actual NEAT algorithm implementation.
+
+<p align="center">
+<img src="double-screenshot.png" alt="double-pendulum" width="600"/>
+</p>
 
 ## Physics Simulation
 
