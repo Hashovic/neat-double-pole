@@ -79,3 +79,7 @@ I did, however, find a few successful Genomes. Using a set seed, I got a Genome 
 ### Room for improvement
 
 If I revisit this project again, I will likely tackle speciation a lot more. It seems like I'm not allowing enough exploration before considering a solution failed. Like I explained in the XOR example, the population found a solution for 3 of the 4 inputs almost right away but really struggled to get over that wall to the fourth, taking hundreds of generations to find a solution. The moment it did, the solution was found within ~4 generations. If I come back to this project, my goal will be to close that gap.
+
+### Try it out!
+
+Of course feel free to clone this repo and run this yourself! I'm using Linux so I'm not sure if this will work for other operating systems. Make sure you have openframeworks installed on your system as well. Thanks for checking this out! 😄
