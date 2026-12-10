@@ -2,7 +2,7 @@
 
 
 Here I will explain the details for this implementation of the <a href="https://gwern.net/doc/reinforcement-learning/exploration/2002-stanley.pdf?utm_source=chatgpt.com">NEAT algorithm</a>
-to solve the double pole balancing problem.
+to solve the double inverted pole balancing problem.
 The C++ programming language was primarily used along with the openFrameworks library for the GUI.
 
 There are two main parts to this project. The first part is the physics simulation and the second is the actual NEAT algorithm implementation.
@@ -16,7 +16,7 @@ There are two main parts to this project. The first part is the physics simulati
 The state of the system is defined by the position of the cart, the velocity of the cart, the angle of both poles and the angular velocity of both poles.
 Additionally, there are masses and lengths defined for each pole.
 
-Here is the video I used to make the calculations: <a href="https://youtu.be/Fo7kuUAHj3s?si=ScwCbmiLb8HLQwNL">Double Inverted Pendulum</a>
+Here is the video I used to make the calculations: <a href="https://youtu.be/Fo7kuUAHj3s?si=ScwCbmiLb8HLQwNL">Inverted Pendulum</a>
 
 I used a Lagrangian to calculate the coupled derivatives of each one of the state variables. I then used a fourth-order Runge-Kutta to find the future state based on the derivates and the current state.
 
